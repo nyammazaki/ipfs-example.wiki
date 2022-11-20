@@ -13,8 +13,8 @@ IPFSは無料でオープンソース公開されており、誰でも自由に�
 現在のインターネットで主要なプロトコルであるHTTP（Hyper Text Transfer Protocol）を補完または置換するプロトコルとして位置付けられ、コンテンツ指向型のプロトコルであるところに大きな特徴があります。
 
 ### IPFSの特徴
+![1-1024x576](https://user-images.githubusercontent.com/111260396/202894800-059ce9ee-a22f-421a-bc07-9df7ecaec1f0.png)
 - P2Pネットワーク
-
 
 
 - コンテンツ指向型のプロトコル
