@@ -15,6 +15,7 @@ IPFSは無料でオープンソース公開されており、誰でも自由に�
 ### IPFSの特徴
 ![1-1024x576](https://user-images.githubusercontent.com/111260396/202894800-059ce9ee-a22f-421a-bc07-9df7ecaec1f0.png)
 - P2Pネットワーク
+![1-s2 0-S0167739X19323003-gr1](https://user-images.githubusercontent.com/111260396/202896033-29c37944-b20f-46e5-94b3-06ea34b8e6d2.jpg)
 
 
 - コンテンツ指向型のプロトコル
