@@ -7,13 +7,13 @@
 - ネットワーク勉強会でプロトコルについて勉強しているので、新しいプロトコルであるIPFSに触れてみるのも面白いかも
 
 ### IPFSとは？
+![1-1024x576](https://user-images.githubusercontent.com/111260396/202894800-059ce9ee-a22f-421a-bc07-9df7ecaec1f0.png)
 IPFS（InterPlanetary File System）は分散ファイルシステムにデータを保存、共有するためのプロトコル、かつP2Pネットワークです。
 IPFSは無料でオープンソース公開されており、誰でも自由にネットワークに参加する事ができます。
 
 現在のインターネットで主要なプロトコルであるHTTP（Hyper Text Transfer Protocol）を補完または置換するプロトコルとして位置付けられ、コンテンツ指向型のプロトコルであるところに大きな特徴があります。
 
 ### IPFSの特徴
-![1-1024x576](https://user-images.githubusercontent.com/111260396/202894800-059ce9ee-a22f-421a-bc07-9df7ecaec1f0.png)
 - P2Pネットワーク
 ![1-s2 0-S0167739X19323003-gr1](https://user-images.githubusercontent.com/111260396/202896033-29c37944-b20f-46e5-94b3-06ea34b8e6d2.jpg)
 
