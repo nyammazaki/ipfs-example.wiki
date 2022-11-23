@@ -49,9 +49,11 @@ NIKEのスニーカーCID
 https://ipfs.io/ipfs/QmUFuKaQLyhGAiugMy81ggqc28Wpn3yrDmyWtRso8t7j1H/base.mp4
 
 - webサイト公開
-　IPFSはストレージとしての利用だけでなく、webサイトを公開することもできます。
-　暗号資産やNFT関連のプロジェクトではIPFS上に静的サイトを公開しているプロジェクトがいくつかあります。
 
-　IPFS上に爆速で静的サイト公開できるサービスfleek
 
-　https://fleek.co/
+IPFSはストレージとしての利用だけでなく、webサイトを公開することもできます。
+暗号資産やNFT関連のプロジェクトではIPFS上に静的サイトを公開しているプロジェクトがいくつかあります。
+
+IPFS上に爆速で静的サイト公開できるサービスfleek
+
+https://fleek.co/
