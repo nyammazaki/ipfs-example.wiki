@@ -40,10 +40,16 @@ IPFS上にアップロードされたファイルは、ファイルデータを�
 
 ### デメリット
 
-### IPFSの活用事例
-- NFTの画像データ保存
-NIKEが発表したAR、NFTを活用した次世代スニーカープロジェクト[「crypto kicks」](https://www.youtube.com/watch?v=h6dtzwMfLa0)で、NFTの画像、動画などのメタデータ保存に使われている。
+### IPFSの使用例
+- NFTの画像、動画データ保存
+
+例：NIKEが発表したAR、NFTを活用した次世代スニーカープロジェクト[「crypto kicks」](https://www.youtube.com/watch?v=h6dtzwMfLa0)でNFTの画像、動画などのメタデータ保存に使われている。
 
 NIKEのスニーカーCID
 https://ipfs.io/ipfs/QmUFuKaQLyhGAiugMy81ggqc28Wpn3yrDmyWtRso8t7j1H/base.mp4
 
+- webサイト公開
+IPFSはストレージとしての利用だけでなく、webサイトを公開することもできます。
+暗号資産やNFT関連のプロジェクトではIPFS上に静的サイトを公開しているプロジェクトがいくつかあります。
+IPFS上に爆速で静的サイト公開できるサービスfleek
+https://fleek.co/
